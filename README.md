@@ -1,9 +1,8 @@
-# Football-coaching-AI
-Using match data and artificial intelligence to generate tactical football strategies and simulate match scenarios. The system estimates goal probabilities from specific pitch locations and distances, models how build-up play and pass sequences affect scoring chances, evaluates risk-reward trade-offs such as a goalkeeper playing short versus long, and generates and scores tactical scenarios autonomously.
+# Project title
+Football coaching with AI
 
 ## Summary
-Turn match data into winning tactics. Our AI reveals true scoring odds from any spot on the pitch, weighs short vs. long goalkeeper play, and simulates game scenarios—giving coaches clear, data-backed decisions before and during matches.
-Building AI course projec
+This project i about using match data and artificial intelligence to generate tactical football strategies and simulate match scenarios. The system estimates goal probabilities from specific pitch locations and distances, models how build-up play and pass sequences affect scoring chances, evaluates risk-reward trade-offs such as a goalkeeper playing short versus long, and generates and scores tactical scenarios autonomously.
 
 ## Background
 Football matches generate massive amounts of tactical and spatial information, yet coaches and analysts often rely on intuition, highlight clips, or static summary statistics when making strategic decisions. Every match presents thousands of recurring micro-decisions—where to shoot, how long to build up through passes, or how to distribute the ball from the back—making manual evaluation of all trade-offs difficult.This challenge occurs in every match at virtually every level of the game, though data availability varies widely between elite competitions and lower tiers. 
@@ -36,3 +35,6 @@ The project can grow from static probability estimates and isolated scenario che
 The solution is intended for coaches, tactical analysts, and performance staff during match preparation, post-match review, and—where permitted—in-game decision support. Players also interact with the outputs indirectly through training drills, set-piece/build-up rules, and tactical briefings.
 
 Stakeholders affected include coaches and analysts (who gain quantitative scenario comparisons while still needing to judge fit with squad skills), players (whose roles, risk exposure, and tactical freedom may be shaped by data-led plans), and club leadership or opposition analysts. Clear, visual explanations of assumptions and probabilities help ensure the tool supports human judgment rather than dictating rigid play.
+
+## Acknowledgments
+My inspiration is the understanding and fascination of the large about of information created in modern football 
