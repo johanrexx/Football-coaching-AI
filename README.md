@@ -1,5 +1,5 @@
-# Project title
-Football coaching with AI
+# Football coaching with AI
+Final project for the Building AI course
 
 ## Summary
 This project i about using match data and artificial intelligence to generate tactical football strategies and simulate match scenarios. The system estimates goal probabilities from specific pitch locations and distances, models how build-up play and pass sequences affect scoring chances, evaluates risk-reward trade-offs such as a goalkeeper playing short versus long, and generates and scores tactical scenarios autonomously.
