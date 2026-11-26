@@ -1,10 +1,9 @@
 # Football-coaching-AI
-Building AI course projec
-
 Using match data and artificial intelligence to generate tactical football strategies and simulate match scenarios. The system estimates goal probabilities from specific pitch locations and distances, models how build-up play and pass sequences affect scoring chances, evaluates risk-reward trade-offs such as a goalkeeper playing short versus long, and generates and scores tactical scenarios autonomously.
 
 ## Summary
 Turn match data into winning tactics. Our AI reveals true scoring odds from any spot on the pitch, weighs short vs. long goalkeeper play, and simulates game scenarios—giving coaches clear, data-backed decisions before and during matches.
+Building AI course projec
 
 ## Background
 Football matches generate massive amounts of tactical and spatial information, yet coaches and analysts often rely on intuition, highlight clips, or static summary statistics when making strategic decisions. Every match presents thousands of recurring micro-decisions—where to shoot, how long to build up through passes, or how to distribute the ball from the back—making manual evaluation of all trade-offs difficult.This challenge occurs in every match at virtually every level of the game, though data availability varies widely between elite competitions and lower tiers. 
